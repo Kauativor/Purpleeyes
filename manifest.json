@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "sheet": {
+    "cols": 3,
+    "rows": 4,
+    "cellW": 341,
+    "cellH": 234
+  },
+  "intro": {
+    "prefix": "si_",
+    "count": 24,
+    "fps": 30,
+    "sheets": 2
+  },
+  "loop": {
+    "prefix": "sl_",
+    "count": 60,
+    "fps": 20,
+    "sheets": 5
+  }
+}
